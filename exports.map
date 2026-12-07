@@ -1,0 +1,11 @@
+{
+ global:
+  ustack_*;
+  socket; bind; listen; connect; accept; accept4;
+  send; recv; sendto; recvfrom; sendmsg; recvmsg;
+  read; write; readv; writev; close; shutdown;
+  getsockname; getpeername; getsockopt; setsockopt;
+  epoll_create; epoll_create1; epoll_ctl; epoll_wait; epoll_pwait; poll; select;
+  fcntl; fcntl64; ioctl; dup; dup2; dup3;
+ local: *;
+};

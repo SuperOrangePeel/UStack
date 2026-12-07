@@ -1,0 +1,23 @@
+# Build outputs
+build/
+build-dpdk-pic/
+libustack.so
+*.o
+*.d
+*.a
+*.so
+
+# Third-party tarballs and benchmark outputs
+third_party/
+results/
+validation/
+compile_commands.json
+
+# Editor / OS artifacts
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+__pycache__/
+*.pyc
